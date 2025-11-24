@@ -10,7 +10,7 @@ Create professional, customized `.pptx` files from any topic using AI-driven con
 * **Feedback loop:** Edit or refine presentation draft before generating the final `.pptx`.
 
 ## Project Structure
-
+```text
 PPTCreator/
 │
 ├── components/
