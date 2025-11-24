@@ -1,0 +1,9 @@
+streamlit
+openai
+python-pptx
+requests
+python-dotenv
+groq
+autogen-agentchat
+autogen-ext[openai]
+pyyaml

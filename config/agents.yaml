@@ -1,0 +1,26 @@
+agents:
+  planner:
+    name: "planner_agent"
+    type: "AssistantAgent"
+    system_message_file: "config/prompts/planner.txt"
+    description: "Creates initial presentation structure based on topic"
+   
+  content_enhancer:
+    name: "content_agent"
+    type: "AssistantAgent"
+    system_message_file: "config/prompts/content_enhancer.txt"
+    description: "Enhances content quality while preserving structure"
+   
+  reviewer:
+    name: "reviewer_agent"
+    type: "AssistantAgent"
+    system_message_file: "config/prompts/reviewer.txt"
+    description: "Validates JSON structure and content quality"
+
+
+orchestration:
+  pattern: "round_robin"
+  max_turns: 10
+  initial_agent: "planner"
+
+

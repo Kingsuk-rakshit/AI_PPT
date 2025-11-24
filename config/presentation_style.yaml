@@ -1,0 +1,67 @@
+slide_dimensions:
+  width_inches: 10
+  height_inches: 5.625
+
+
+title_slide:
+  font_sizes:
+    long_title: 32    # > 40 chars
+    medium_title: 38  # > 25 chars
+    short_title: 44   # default
+  thresholds:
+    long: 40
+    medium: 25
+
+
+table_of_contents:
+  font_sizes:
+    many_items: 14    # > 8 items
+    medium_items: 16  # > 5 items
+    few_items: 20     # default
+  spacing:
+    many_items: 8
+    medium_items: 12
+    few_items: 14
+  two_column_threshold: 4
+
+
+content_slides:
+  title:
+    font_sizes:
+      long: 24
+      medium: 26
+      short: 28
+    thresholds:
+      long: 50
+      medium: 35
+ 
+  content:
+    sizing_rules:
+      - condition: "bullets >= 5 or chars > 700"
+        font_size: 11
+        spacing: 3
+      - condition: "bullets >= 4 or chars > 550"
+        font_size: 12
+        spacing: 4
+      - condition: "chars > 400"
+        font_size: 14
+        spacing: 6
+      - condition: "default"
+        font_size: 16
+        spacing: 8
+
+
+conclusion_slide:
+  sizing_rules:
+    - condition: "bullets >= 5 or chars > 600"
+      font_size: 13
+      spacing: 6
+    - condition: "bullets >= 4 or chars > 450"
+      font_size: 15
+      spacing: 8
+    - condition: "chars > 300"
+      font_size: 16
+      spacing: 10
+    - condition: "default"
+      font_size: 20
+      spacing: 14

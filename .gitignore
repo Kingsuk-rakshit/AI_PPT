@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv
+
+
+# Environment Variables & API Keys
+.env
+.env.local
+*.key
+config/*.json
+
+
+# Generated PowerPoint Presentations
+*.pptx
+generated_presentation_*.pptx
+
+
+# Downloaded Images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+
+
+# AutoGen Logs
+logs/
+*.log
+autogen_run_*.log
+
+
+# IDE Settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# Temporary Files
+*.tmp
+*.temp
+.cache/
